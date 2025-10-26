@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 4b10e7a1429b75748bbf2f46b589dfc8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - hoveredNode: {instanceID: 0}
+  - selectedNode: {instanceID: 0}
+  - slider_R: {instanceID: 0}
+  - slider_Y: {instanceID: 0}
+  - slider_P: {instanceID: 0}
+  - tg_waveform: {instanceID: 0}
+  - tg_note: {instanceID: 0}
+  - default_note_toggle: {instanceID: 0}
+  - default_waveform_toggle: {instanceID: 0}
+  - waveform_holder: {instanceID: 0}
+  - slider_holder: {instanceID: 0}
+  - note_holder: {instanceID: 0}
+  - tempo_slider: {instanceID: 0}
+  - master_mixer: {fileID: 492805009480472232, guid: 46d42a7281fa14a41856265164c8ced2, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
